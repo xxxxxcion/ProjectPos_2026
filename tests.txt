@@ -1,0 +1,14 @@
+test_cancel (test_pos.Tests) ... ok
+test_change (test_pos.Tests) ... ok
+test_failure (test_pos.Tests) ... ok
+test_input (test_pos.Tests) ... ok
+test_limit (test_pos.Tests) ... ok
+test_original (test_pos.Tests) ... ok
+test_partial (test_pos.Tests) ... ok
+test_price (test_pos.Tests) ... ok
+test_short (test_pos.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.024s
+
+OK
